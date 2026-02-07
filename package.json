@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "mediasoup-client": "^3.18.6"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.2"
+  }
+}
